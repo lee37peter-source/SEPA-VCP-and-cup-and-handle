@@ -33,10 +33,10 @@
   "score": 60.2,
   "rs": 90,
   "status": "open",
-  "last": 253.36,
-  "ret_pct": 21.09,
+  "last": 248.86,
+  "ret_pct": 18.94,
   "max_pct": 25.92,
-  "days": 33,
+  "days": 34,
   "exit_date": null
  },
  {
@@ -53,10 +53,10 @@
   "score": 51.2,
   "rs": 84,
   "status": "open",
-  "last": 279.48,
-  "ret_pct": 8.38,
+  "last": 275.79,
+  "ret_pct": 6.95,
   "max_pct": 8.79,
-  "days": 33,
+  "days": 34,
   "exit_date": null
  },
  {
@@ -72,12 +72,12 @@
   "pivot": 198.12,
   "score": 33.0,
   "rs": 78,
-  "status": "open",
-  "last": 185.13,
-  "ret_pct": -6.66,
+  "status": "stopped",
+  "last": 182.46,
+  "ret_pct": -8.0,
   "max_pct": 5.06,
-  "days": 32,
-  "exit_date": null
+  "days": 33,
+  "exit_date": "2026-11-30"
  },
  {
   "id": "2026-10-15-PACS-dbl",
@@ -113,10 +113,10 @@
   "score": 70.6,
   "rs": 82,
   "status": "open",
-  "last": 12.92,
-  "ret_pct": 10.62,
+  "last": 12.79,
+  "ret_pct": 9.5,
   "max_pct": 13.18,
-  "days": 30,
+  "days": 31,
   "exit_date": null
  },
  {
@@ -133,10 +133,10 @@
   "score": 65.5,
   "rs": 81,
   "status": "open",
-  "last": 176.55,
-  "ret_pct": 6.23,
+  "last": 176.21,
+  "ret_pct": 6.02,
   "max_pct": 9.39,
-  "days": 30,
+  "days": 31,
   "exit_date": null
  },
  {
@@ -153,10 +153,10 @@
   "score": 58.7,
   "rs": 82,
   "status": "open",
-  "last": 12.92,
-  "ret_pct": 8.75,
+  "last": 12.79,
+  "ret_pct": 7.66,
   "max_pct": 11.28,
-  "days": 30,
+  "days": 31,
   "exit_date": null
  },
  {
@@ -173,10 +173,10 @@
   "score": 56.0,
   "rs": 88,
   "status": "open",
-  "last": 199.46,
-  "ret_pct": 0.94,
+  "last": 199.15,
+  "ret_pct": 0.78,
   "max_pct": 5.22,
-  "days": 30,
+  "days": 31,
   "exit_date": null
  },
  {
@@ -193,10 +193,10 @@
   "score": 45.0,
   "rs": 83,
   "status": "open",
-  "last": 17.32,
-  "ret_pct": -1.93,
+  "last": 16.78,
+  "ret_pct": -4.98,
   "max_pct": 4.36,
-  "days": 30,
+  "days": 31,
   "exit_date": null
  },
  {
@@ -233,10 +233,10 @@
   "score": 34.4,
   "rs": 84,
   "status": "open",
-  "last": 35.45,
-  "ret_pct": 6.11,
+  "last": 34.11,
+  "ret_pct": 2.1,
   "max_pct": 14.61,
-  "days": 30,
+  "days": 31,
   "exit_date": null
  },
  {
@@ -273,10 +273,10 @@
   "score": 43.9,
   "rs": 89,
   "status": "open",
-  "last": 148.7,
-  "ret_pct": -3.52,
+  "last": 151.52,
+  "ret_pct": -1.69,
   "max_pct": 7.66,
-  "days": 29,
+  "days": 30,
   "exit_date": null
  },
  {
@@ -373,10 +373,10 @@
   "score": 49.1,
   "rs": 70,
   "status": "open",
-  "last": 191.23,
-  "ret_pct": 12.2,
+  "last": 190.04,
+  "ret_pct": 11.5,
   "max_pct": 15.04,
-  "days": 27,
+  "days": 28,
   "exit_date": null
  },
  {
@@ -393,10 +393,10 @@
   "score": 45.0,
   "rs": 90,
   "status": "open",
-  "last": 19.77,
-  "ret_pct": 13.43,
+  "last": 19.61,
+  "ret_pct": 12.51,
   "max_pct": 16.18,
-  "days": 27,
+  "days": 28,
   "exit_date": null
  },
  {
@@ -433,10 +433,10 @@
   "score": 36.3,
   "rs": 73,
   "status": "open",
-  "last": 54.58,
-  "ret_pct": 13.57,
+  "last": 53.63,
+  "ret_pct": 11.59,
   "max_pct": 25.28,
-  "days": 27,
+  "days": 28,
   "exit_date": null
  },
  {
@@ -513,10 +513,10 @@
   "score": 46.5,
   "rs": 78,
   "status": "open",
-  "last": 603.98,
-  "ret_pct": -6.11,
+  "last": 601.23,
+  "ret_pct": -6.54,
   "max_pct": 7.88,
-  "days": 26,
+  "days": 27,
   "exit_date": null
  },
  {
@@ -553,10 +553,10 @@
   "score": 63.5,
   "rs": 89,
   "status": "open",
-  "last": 48.52,
-  "ret_pct": -0.66,
+  "last": 47.94,
+  "ret_pct": -1.84,
   "max_pct": 6.72,
-  "days": 25,
+  "days": 26,
   "exit_date": null
  },
  {
@@ -573,10 +573,10 @@
   "score": 46.7,
   "rs": 84,
   "status": "open",
-  "last": 40.47,
-  "ret_pct": -3.07,
+  "last": 40.09,
+  "ret_pct": -3.98,
   "max_pct": 7.52,
-  "days": 25,
+  "days": 26,
   "exit_date": null
  },
  {
@@ -593,10 +593,10 @@
   "score": 45.4,
   "rs": 86,
   "status": "open",
-  "last": 67.57,
-  "ret_pct": 13.05,
+  "last": 66.14,
+  "ret_pct": 10.66,
   "max_pct": 16.1,
-  "days": 25,
+  "days": 26,
   "exit_date": null
  },
  {
@@ -613,10 +613,10 @@
   "score": 41.8,
   "rs": 89,
   "status": "open",
-  "last": 30.64,
-  "ret_pct": 8.15,
+  "last": 29.88,
+  "ret_pct": 5.47,
   "max_pct": 19.1,
-  "days": 25,
+  "days": 26,
   "exit_date": null
  },
  {
@@ -653,10 +653,10 @@
   "score": 37.2,
   "rs": 91,
   "status": "open",
-  "last": 33.69,
-  "ret_pct": 40.67,
+  "last": 33.84,
+  "ret_pct": 41.29,
   "max_pct": 44.18,
-  "days": 25,
+  "days": 26,
   "exit_date": null
  },
  {
@@ -673,10 +673,10 @@
   "score": 65.3,
   "rs": 88,
   "status": "open",
-  "last": 33.43,
-  "ret_pct": 1.43,
+  "last": 33.46,
+  "ret_pct": 1.52,
   "max_pct": 6.31,
-  "days": 25,
+  "days": 26,
   "exit_date": null
  },
  {
@@ -713,10 +713,10 @@
   "score": 41.2,
   "rs": 80,
   "status": "open",
-  "last": 38.05,
-  "ret_pct": 0.63,
+  "last": 37.7,
+  "ret_pct": -0.29,
   "max_pct": 5.13,
-  "days": 24,
+  "days": 25,
   "exit_date": null
  },
  {
@@ -813,10 +813,10 @@
   "score": 48.2,
   "rs": 75,
   "status": "open",
-  "last": 134.52,
-  "ret_pct": 4.33,
-  "max_pct": 4.45,
-  "days": 22,
+  "last": 134.24,
+  "ret_pct": 4.11,
+  "max_pct": 5.43,
+  "days": 23,
   "exit_date": null
  },
  {
@@ -873,10 +873,10 @@
   "score": 35.5,
   "rs": 84,
   "status": "open",
-  "last": 21.81,
-  "ret_pct": 9.32,
+  "last": 21.79,
+  "ret_pct": 9.22,
   "max_pct": 13.33,
-  "days": 22,
+  "days": 23,
   "exit_date": null
  },
  {
@@ -893,10 +893,10 @@
   "score": 51.7,
   "rs": 86,
   "status": "open",
-  "last": 66.98,
-  "ret_pct": 0.71,
+  "last": 66.78,
+  "ret_pct": 0.41,
   "max_pct": 9.26,
-  "days": 21,
+  "days": 22,
   "exit_date": null
  },
  {
@@ -913,10 +913,10 @@
   "score": 58.4,
   "rs": 86,
   "status": "open",
-  "last": 370.42,
-  "ret_pct": 2.82,
+  "last": 370.44,
+  "ret_pct": 2.83,
   "max_pct": 5.17,
-  "days": 21,
+  "days": 22,
   "exit_date": null
  },
  {
@@ -933,10 +933,10 @@
   "score": 66.1,
   "rs": 77,
   "status": "open",
-  "last": 83.64,
-  "ret_pct": 7.74,
+  "last": 83.84,
+  "ret_pct": 8.0,
   "max_pct": 11.99,
-  "days": 20,
+  "days": 21,
   "exit_date": null
  },
  {
@@ -993,10 +993,10 @@
   "score": 51.9,
   "rs": 74,
   "status": "open",
-  "last": 187.87,
-  "ret_pct": 1.89,
+  "last": 186.15,
+  "ret_pct": 0.95,
   "max_pct": 5.88,
-  "days": 20,
+  "days": 21,
   "exit_date": null
  },
  {
@@ -1013,10 +1013,10 @@
   "score": 51.6,
   "rs": 71,
   "status": "open",
-  "last": 154.25,
-  "ret_pct": 19.08,
+  "last": 149.15,
+  "ret_pct": 15.15,
   "max_pct": 22.6,
-  "days": 20,
+  "days": 21,
   "exit_date": null
  },
  {
@@ -1033,10 +1033,10 @@
   "score": 45.3,
   "rs": 75,
   "status": "open",
-  "last": 123.58,
-  "ret_pct": -0.02,
+  "last": 122.22,
+  "ret_pct": -1.12,
   "max_pct": 6.46,
-  "days": 20,
+  "days": 21,
   "exit_date": null
  },
  {
@@ -1053,10 +1053,10 @@
   "score": 44.4,
   "rs": 82,
   "status": "open",
-  "last": 63.15,
-  "ret_pct": -3.34,
-  "max_pct": 3.51,
-  "days": 20,
+  "last": 62.51,
+  "ret_pct": -4.32,
+  "max_pct": 2.88,
+  "days": 21,
   "exit_date": null
  },
  {
@@ -1093,10 +1093,10 @@
   "score": 57.1,
   "rs": 86,
   "status": "open",
-  "last": 246.93,
-  "ret_pct": 2.37,
+  "last": 246.86,
+  "ret_pct": 2.34,
   "max_pct": 6.43,
-  "days": 19,
+  "days": 20,
   "exit_date": null
  },
  {
@@ -1113,10 +1113,10 @@
   "score": 50.5,
   "rs": 96,
   "status": "open",
-  "last": 69.46,
-  "ret_pct": 17.67,
+  "last": 68.89,
+  "ret_pct": 16.7,
   "max_pct": 20.68,
-  "days": 19,
+  "days": 20,
   "exit_date": null
  },
  {
@@ -1213,10 +1213,10 @@
   "score": 73.5,
   "rs": 85,
   "status": "open",
-  "last": 103.63,
-  "ret_pct": -1.36,
+  "last": 102.38,
+  "ret_pct": -2.55,
   "max_pct": 4.55,
-  "days": 18,
+  "days": 19,
   "exit_date": null
  },
  {
@@ -1253,10 +1253,10 @@
   "score": 65.3,
   "rs": 80,
   "status": "open",
-  "last": 122.9,
-  "ret_pct": 4.48,
+  "last": 122.74,
+  "ret_pct": 4.34,
   "max_pct": 6.69,
-  "days": 18,
+  "days": 19,
   "exit_date": null
  },
  {
@@ -1273,10 +1273,10 @@
   "score": 45.4,
   "rs": 82,
   "status": "open",
-  "last": 112.52,
-  "ret_pct": 7.25,
-  "max_pct": 7.35,
-  "days": 18,
+  "last": 112.01,
+  "ret_pct": 6.77,
+  "max_pct": 7.44,
+  "days": 19,
   "exit_date": null
  },
  {
@@ -1293,10 +1293,10 @@
   "score": 39.0,
   "rs": 76,
   "status": "open",
-  "last": 25.99,
-  "ret_pct": 21.51,
-  "max_pct": 22.72,
-  "days": 18,
+  "last": 26.03,
+  "ret_pct": 21.69,
+  "max_pct": 25.99,
+  "days": 19,
   "exit_date": null
  },
  {
@@ -1313,10 +1313,10 @@
   "score": 82.5,
   "rs": 92,
   "status": "open",
-  "last": 13.85,
-  "ret_pct": 0.0,
+  "last": 13.92,
+  "ret_pct": 0.51,
   "max_pct": 0.65,
-  "days": 17,
+  "days": 18,
   "exit_date": null
  },
  {
@@ -1373,10 +1373,10 @@
   "score": 37.0,
   "rs": 82,
   "status": "open",
-  "last": 320.2,
-  "ret_pct": 2.54,
-  "max_pct": 3.87,
-  "days": 17,
+  "last": 323.26,
+  "ret_pct": 3.52,
+  "max_pct": 3.97,
+  "days": 18,
   "exit_date": null
  },
  {
@@ -1433,10 +1433,10 @@
   "score": 65.6,
   "rs": 81,
   "status": "open",
-  "last": 84.82,
-  "ret_pct": -1.4,
+  "last": 83.83,
+  "ret_pct": -2.55,
   "max_pct": 7.56,
-  "days": 16,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1493,10 +1493,10 @@
   "score": 60.6,
   "rs": 72,
   "status": "open",
-  "last": 55.95,
-  "ret_pct": 2.02,
+  "last": 57.16,
+  "ret_pct": 4.23,
   "max_pct": 6.44,
-  "days": 16,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1513,10 +1513,10 @@
   "score": 57.0,
   "rs": 76,
   "status": "open",
-  "last": 9.91,
-  "ret_pct": -1.1,
+  "last": 9.76,
+  "ret_pct": -2.59,
   "max_pct": 2.1,
-  "days": 16,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1533,10 +1533,10 @@
   "score": 56.6,
   "rs": 88,
   "status": "open",
-  "last": 1075.66,
-  "ret_pct": 4.3,
+  "last": 1076.64,
+  "ret_pct": 4.4,
   "max_pct": 8.75,
-  "days": 16,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1613,10 +1613,10 @@
   "score": 50.4,
   "rs": 82,
   "status": "open",
-  "last": 249.69,
-  "ret_pct": 2.98,
-  "max_pct": 3.12,
-  "days": 16,
+  "last": 245.35,
+  "ret_pct": 1.19,
+  "max_pct": 3.63,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1633,10 +1633,10 @@
   "score": 49.7,
   "rs": 62,
   "status": "open",
-  "last": 52.72,
-  "ret_pct": 6.55,
+  "last": 51.78,
+  "ret_pct": 4.65,
   "max_pct": 7.32,
-  "days": 16,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1673,10 +1673,10 @@
   "score": 48.7,
   "rs": 84,
   "status": "open",
-  "last": 328.18,
-  "ret_pct": 8.2,
-  "max_pct": 8.47,
-  "days": 16,
+  "last": 324.03,
+  "ret_pct": 6.83,
+  "max_pct": 8.8,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1713,10 +1713,10 @@
   "score": 40.0,
   "rs": 74,
   "status": "open",
-  "last": 1166.96,
-  "ret_pct": -1.42,
+  "last": 1163.8,
+  "ret_pct": -1.69,
   "max_pct": 4.93,
-  "days": 16,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1773,10 +1773,10 @@
   "score": 33.6,
   "rs": 79,
   "status": "open",
-  "last": 106.0,
-  "ret_pct": 10.19,
+  "last": 104.94,
+  "ret_pct": 9.09,
   "max_pct": 12.27,
-  "days": 16,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1793,10 +1793,10 @@
   "score": 32.4,
   "rs": 85,
   "status": "open",
-  "last": 26.79,
-  "ret_pct": 2.41,
-  "max_pct": 5.47,
-  "days": 16,
+  "last": 26.65,
+  "ret_pct": 1.87,
+  "max_pct": 5.43,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1833,10 +1833,10 @@
   "score": 58.3,
   "rs": 81,
   "status": "open",
-  "last": 99.38,
-  "ret_pct": 3.34,
-  "max_pct": 3.46,
-  "days": 16,
+  "last": 98.22,
+  "ret_pct": 2.13,
+  "max_pct": 3.47,
+  "days": 17,
   "exit_date": null
  },
  {
@@ -1973,10 +1973,10 @@
   "score": 66.4,
   "rs": 83,
   "status": "open",
-  "last": 16.04,
-  "ret_pct": 4.22,
+  "last": 15.96,
+  "ret_pct": 3.7,
   "max_pct": 9.94,
-  "days": 15,
+  "days": 16,
   "exit_date": null
  },
  {
@@ -2013,10 +2013,10 @@
   "score": 41.3,
   "rs": 83,
   "status": "open",
-  "last": 16.04,
-  "ret_pct": 4.09,
+  "last": 15.96,
+  "ret_pct": 3.57,
   "max_pct": 9.8,
-  "days": 15,
+  "days": 16,
   "exit_date": null
  },
  {
@@ -2053,10 +2053,10 @@
   "score": 37.4,
   "rs": 91,
   "status": "open",
-  "last": 142.59,
-  "ret_pct": 5.4,
-  "max_pct": 5.95,
-  "days": 15,
+  "last": 139.15,
+  "ret_pct": 2.86,
+  "max_pct": 5.96,
+  "days": 16,
   "exit_date": null
  },
  {
@@ -2073,10 +2073,10 @@
   "score": 59.8,
   "rs": 91,
   "status": "open",
-  "last": 24.08,
-  "ret_pct": 1.86,
+  "last": 24.77,
+  "ret_pct": 4.78,
   "max_pct": 7.45,
-  "days": 14,
+  "days": 15,
   "exit_date": null
  },
  {
@@ -2093,10 +2093,10 @@
   "score": 53.7,
   "rs": 80,
   "status": "open",
-  "last": 60.3,
-  "ret_pct": 5.33,
+  "last": 59.15,
+  "ret_pct": 3.32,
   "max_pct": 6.01,
-  "days": 14,
+  "days": 15,
   "exit_date": null
  },
  {
@@ -2113,10 +2113,10 @@
   "score": 39.6,
   "rs": 93,
   "status": "open",
-  "last": 43.25,
-  "ret_pct": 12.13,
-  "max_pct": 12.21,
-  "days": 14,
+  "last": 44.57,
+  "ret_pct": 15.56,
+  "max_pct": 15.79,
+  "days": 15,
   "exit_date": null
  },
  {
@@ -2133,10 +2133,10 @@
   "score": 31.5,
   "rs": 80,
   "status": "open",
-  "last": 60.3,
-  "ret_pct": 4.51,
+  "last": 59.15,
+  "ret_pct": 2.51,
   "max_pct": 5.18,
-  "days": 14,
+  "days": 15,
   "exit_date": null
  },
  {
@@ -2193,10 +2193,10 @@
   "score": 41.7,
   "rs": 87,
   "status": "open",
-  "last": 26.99,
-  "ret_pct": -0.63,
+  "last": 26.6,
+  "ret_pct": -2.06,
   "max_pct": 1.44,
-  "days": 12,
+  "days": 13,
   "exit_date": null
  },
  {
@@ -2213,10 +2213,10 @@
   "score": 36.4,
   "rs": 88,
   "status": "open",
-  "last": 38.8,
-  "ret_pct": 1.6,
+  "last": 38.2,
+  "ret_pct": 0.03,
   "max_pct": 3.43,
-  "days": 12,
+  "days": 13,
   "exit_date": null
  },
  {
@@ -2233,10 +2233,10 @@
   "score": 51.9,
   "rs": 64,
   "status": "open",
-  "last": 40.92,
-  "ret_pct": 10.09,
-  "max_pct": 11.5,
-  "days": 11,
+  "last": 40.3,
+  "ret_pct": 8.42,
+  "max_pct": 11.65,
+  "days": 12,
   "exit_date": null
  },
  {
@@ -2313,10 +2313,10 @@
   "score": 57.1,
   "rs": 73,
   "status": "open",
-  "last": 63.2,
-  "ret_pct": 1.09,
+  "last": 62.8,
+  "ret_pct": 0.45,
   "max_pct": 5.17,
-  "days": 8,
+  "days": 9,
   "exit_date": null
  },
  {
@@ -2333,10 +2333,10 @@
   "score": 46.5,
   "rs": 90,
   "status": "open",
-  "last": 229.68,
-  "ret_pct": 6.54,
-  "max_pct": 7.76,
-  "days": 6,
+  "last": 231.12,
+  "ret_pct": 7.2,
+  "max_pct": 8.05,
+  "days": 7,
   "exit_date": null
  },
  {
@@ -2353,10 +2353,10 @@
   "score": 62.6,
   "rs": 86,
   "status": "open",
-  "last": 95.62,
-  "ret_pct": -3.64,
+  "last": 93.7,
+  "ret_pct": -5.57,
   "max_pct": 0.49,
-  "days": 6,
+  "days": 7,
   "exit_date": null
  },
  {
@@ -2373,10 +2373,10 @@
   "score": 79.0,
   "rs": 96,
   "status": "open",
-  "last": 52.96,
-  "ret_pct": -0.02,
-  "max_pct": 0.0,
-  "days": 3,
+  "last": 52.98,
+  "ret_pct": 0.02,
+  "max_pct": 0.06,
+  "days": 4,
   "exit_date": null
  },
  {
@@ -2393,10 +2393,10 @@
   "score": 72.2,
   "rs": 92,
   "status": "open",
-  "last": 50.99,
-  "ret_pct": 5.44,
-  "max_pct": 6.37,
-  "days": 2,
+  "last": 51.31,
+  "ret_pct": 6.1,
+  "max_pct": 6.97,
+  "days": 3,
   "exit_date": null
  },
  {
@@ -2413,10 +2413,10 @@
   "score": 73.5,
   "rs": 76,
   "status": "open",
-  "last": 36.7,
-  "ret_pct": 3.03,
-  "max_pct": 3.09,
-  "days": 1,
+  "last": 37.33,
+  "ret_pct": 4.8,
+  "max_pct": 5.25,
+  "days": 2,
   "exit_date": null
  },
  {
@@ -2433,10 +2433,10 @@
   "score": 70.5,
   "rs": 89,
   "status": "open",
-  "last": 165.8,
-  "ret_pct": 6.64,
+  "last": 160.22,
+  "ret_pct": 3.06,
   "max_pct": 9.31,
-  "days": 1,
+  "days": 2,
   "exit_date": null
  },
  {
@@ -2453,10 +2453,10 @@
   "score": 66.1,
   "rs": 97,
   "status": "open",
-  "last": 29.47,
-  "ret_pct": 0.92,
+  "last": 29.15,
+  "ret_pct": -0.17,
   "max_pct": 1.27,
-  "days": 1,
+  "days": 2,
   "exit_date": null
  },
  {
@@ -2473,10 +2473,10 @@
   "score": 54.1,
   "rs": 83,
   "status": "open",
-  "last": 359.85,
-  "ret_pct": 4.73,
+  "last": 356.16,
+  "ret_pct": 3.66,
   "max_pct": 4.84,
-  "days": 1,
+  "days": 2,
   "exit_date": null
  },
  {
@@ -2493,10 +2493,30 @@
   "score": 49.5,
   "rs": 90,
   "status": "open",
-  "last": 26.79,
-  "ret_pct": -1.25,
-  "max_pct": 1.7,
-  "days": 1,
+  "last": 26.65,
+  "ret_pct": -1.77,
+  "max_pct": 1.66,
+  "days": 2,
+  "exit_date": null
+ },
+ {
+  "id": "2026-11-30-BLMN-vcp",
+  "date": "2026-11-30",
+  "ticker": "BLMN",
+  "name": "Bloomin' Brands, Inc.",
+  "pattern": "vcp",
+  "pattern_name": "VCP",
+  "signal": "EXTENDED",
+  "entry": 11.67,
+  "stop": 10.74,
+  "pivot": 10.91,
+  "score": 67.6,
+  "rs": 94,
+  "status": "open",
+  "last": 11.67,
+  "ret_pct": 0.0,
+  "max_pct": 1.2,
+  "days": 0,
   "exit_date": null
  }
 ]
