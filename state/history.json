@@ -55,7 +55,7 @@
   "status": "open",
   "last": 275.79,
   "ret_pct": 6.95,
-  "max_pct": 8.79,
+  "max_pct": 8.92,
   "days": 34,
   "exit_date": null
  },
@@ -395,7 +395,7 @@
   "status": "open",
   "last": 19.61,
   "ret_pct": 12.51,
-  "max_pct": 16.18,
+  "max_pct": 15.71,
   "days": 28,
   "exit_date": null
  },
@@ -1275,7 +1275,7 @@
   "status": "open",
   "last": 112.01,
   "ret_pct": 6.77,
-  "max_pct": 7.44,
+  "max_pct": 7.46,
   "days": 19,
   "exit_date": null
  },
@@ -2335,7 +2335,7 @@
   "status": "open",
   "last": 231.12,
   "ret_pct": 7.2,
-  "max_pct": 8.05,
+  "max_pct": 8.06,
   "days": 7,
   "exit_date": null
  },
@@ -2516,6 +2516,26 @@
   "last": 11.67,
   "ret_pct": 0.0,
   "max_pct": 1.2,
+  "days": 0,
+  "exit_date": null
+ },
+ {
+  "id": "2026-11-30-ZIM-flat",
+  "date": "2026-11-30",
+  "ticker": "ZIM",
+  "name": "ZIM Integrated Shipping Services Ltd.",
+  "pattern": "flat",
+  "pattern_name": "Flat Base",
+  "signal": "BREAKOUT",
+  "entry": 29.1,
+  "stop": 26.77,
+  "pivot": 29.06,
+  "score": 50.1,
+  "rs": 90,
+  "status": "open",
+  "last": 29.53,
+  "ret_pct": 1.48,
+  "max_pct": 1.82,
   "days": 0,
   "exit_date": null
  }
