@@ -2395,7 +2395,7 @@
   "status": "open",
   "last": 66.6,
   "ret_pct": 37.72,
-  "max_pct": 44.54,
+  "max_pct": 44.62,
   "days": 18,
   "exit_date": null
  },
@@ -2555,7 +2555,7 @@
   "status": "open",
   "last": 17.98,
   "ret_pct": 9.57,
-  "max_pct": 9.9,
+  "max_pct": 9.93,
   "days": 14,
   "exit_date": null
  },
@@ -2995,7 +2995,7 @@
   "status": "open",
   "last": 86.32,
   "ret_pct": 1.83,
-  "max_pct": 2.44,
+  "max_pct": 2.45,
   "days": 0,
   "exit_date": null
  },
