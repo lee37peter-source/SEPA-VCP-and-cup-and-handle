@@ -33,10 +33,10 @@
   "score": 60.2,
   "rs": 90,
   "status": "open",
-  "last": 231.37,
-  "ret_pct": 10.58,
+  "last": 236.94,
+  "ret_pct": 13.24,
   "max_pct": 26.17,
-  "days": 53,
+  "days": 54,
   "exit_date": null
  },
  {
@@ -113,10 +113,10 @@
   "score": 70.6,
   "rs": 82,
   "status": "open",
-  "last": 12.24,
-  "ret_pct": 4.79,
+  "last": 12.45,
+  "ret_pct": 6.59,
   "max_pct": 17.64,
-  "days": 50,
+  "days": 51,
   "exit_date": null
  },
  {
@@ -133,10 +133,10 @@
   "score": 65.5,
   "rs": 81,
   "status": "open",
-  "last": 174.12,
-  "ret_pct": 4.77,
+  "last": 173.34,
+  "ret_pct": 4.3,
   "max_pct": 11.19,
-  "days": 50,
+  "days": 51,
   "exit_date": null
  },
  {
@@ -153,10 +153,10 @@
   "score": 58.7,
   "rs": 82,
   "status": "open",
-  "last": 12.24,
-  "ret_pct": 3.03,
+  "last": 12.45,
+  "ret_pct": 4.8,
   "max_pct": 15.66,
-  "days": 50,
+  "days": 51,
   "exit_date": null
  },
  {
@@ -173,10 +173,10 @@
   "score": 56.0,
   "rs": 88,
   "status": "open",
-  "last": 203.71,
-  "ret_pct": 3.09,
+  "last": 204.52,
+  "ret_pct": 3.5,
   "max_pct": 5.96,
-  "days": 50,
+  "days": 51,
   "exit_date": null
  },
  {
@@ -233,10 +233,10 @@
   "score": 34.4,
   "rs": 84,
   "status": "open",
-  "last": 33.35,
-  "ret_pct": -0.18,
+  "last": 33.5,
+  "ret_pct": 0.27,
   "max_pct": 14.61,
-  "days": 50,
+  "days": 51,
   "exit_date": null
  },
  {
@@ -373,10 +373,10 @@
   "score": 49.1,
   "rs": 70,
   "status": "open",
-  "last": 189.33,
-  "ret_pct": 11.08,
+  "last": 190.66,
+  "ret_pct": 11.86,
   "max_pct": 15.04,
-  "days": 47,
+  "days": 48,
   "exit_date": null
  },
  {
@@ -393,10 +393,10 @@
   "score": 45.0,
   "rs": 90,
   "status": "open",
-  "last": 18.83,
-  "ret_pct": 8.03,
+  "last": 18.95,
+  "ret_pct": 8.72,
   "max_pct": 17.93,
-  "days": 47,
+  "days": 48,
   "exit_date": null
  },
  {
@@ -433,10 +433,10 @@
   "score": 36.3,
   "rs": 73,
   "status": "open",
-  "last": 51.32,
-  "ret_pct": 6.78,
+  "last": 51.09,
+  "ret_pct": 6.3,
   "max_pct": 25.28,
-  "days": 47,
+  "days": 48,
   "exit_date": null
  },
  {
@@ -593,10 +593,10 @@
   "score": 45.4,
   "rs": 86,
   "status": "open",
-  "last": 64.68,
-  "ret_pct": 8.21,
+  "last": 64.54,
+  "ret_pct": 7.98,
   "max_pct": 16.1,
-  "days": 45,
+  "days": 46,
   "exit_date": null
  },
  {
@@ -613,10 +613,10 @@
   "score": 41.8,
   "rs": 89,
   "status": "open",
-  "last": 27.71,
-  "ret_pct": -2.19,
+  "last": 28.04,
+  "ret_pct": -1.02,
   "max_pct": 19.1,
-  "days": 45,
+  "days": 46,
   "exit_date": null
  },
  {
@@ -653,10 +653,10 @@
   "score": 37.2,
   "rs": 91,
   "status": "open",
-  "last": 31.84,
-  "ret_pct": 32.94,
+  "last": 31.63,
+  "ret_pct": 32.07,
   "max_pct": 46.1,
-  "days": 45,
+  "days": 46,
   "exit_date": null
  },
  {
@@ -873,10 +873,10 @@
   "score": 35.5,
   "rs": 84,
   "status": "open",
-  "last": 20.16,
-  "ret_pct": 1.05,
+  "last": 20.35,
+  "ret_pct": 2.01,
   "max_pct": 13.83,
-  "days": 42,
+  "days": 43,
   "exit_date": null
  },
  {
@@ -913,10 +913,10 @@
   "score": 58.4,
   "rs": 86,
   "status": "open",
-  "last": 382.61,
-  "ret_pct": 6.21,
+  "last": 384.04,
+  "ret_pct": 6.6,
   "max_pct": 7.93,
-  "days": 41,
+  "days": 42,
   "exit_date": null
  },
  {
@@ -933,10 +933,10 @@
   "score": 66.1,
   "rs": 77,
   "status": "open",
-  "last": 85.15,
-  "ret_pct": 9.69,
+  "last": 84.44,
+  "ret_pct": 8.77,
   "max_pct": 13.13,
-  "days": 40,
+  "days": 41,
   "exit_date": null
  },
  {
@@ -993,10 +993,10 @@
   "score": 51.9,
   "rs": 74,
   "status": "open",
-  "last": 181.61,
-  "ret_pct": -1.51,
+  "last": 180.82,
+  "ret_pct": -1.94,
   "max_pct": 7.49,
-  "days": 40,
+  "days": 41,
   "exit_date": null
  },
  {
@@ -1013,10 +1013,10 @@
   "score": 51.6,
   "rs": 71,
   "status": "open",
-  "last": 136.54,
-  "ret_pct": 5.41,
+  "last": 136.01,
+  "ret_pct": 5.0,
   "max_pct": 22.6,
-  "days": 40,
+  "days": 41,
   "exit_date": null
  },
  {
@@ -1033,10 +1033,10 @@
   "score": 45.3,
   "rs": 75,
   "status": "open",
-  "last": 117.79,
-  "ret_pct": -4.7,
+  "last": 118.15,
+  "ret_pct": -4.41,
   "max_pct": 6.46,
-  "days": 40,
+  "days": 41,
   "exit_date": null
  },
  {
@@ -1113,10 +1113,10 @@
   "score": 50.5,
   "rs": 96,
   "status": "open",
-  "last": 64.76,
-  "ret_pct": 9.71,
+  "last": 64.67,
+  "ret_pct": 9.55,
   "max_pct": 21.48,
-  "days": 39,
+  "days": 40,
   "exit_date": null
  },
  {
@@ -1253,10 +1253,10 @@
   "score": 65.3,
   "rs": 80,
   "status": "open",
-  "last": 117.84,
-  "ret_pct": 0.18,
+  "last": 118.49,
+  "ret_pct": 0.73,
   "max_pct": 8.35,
-  "days": 38,
+  "days": 39,
   "exit_date": null
  },
  {
@@ -1273,10 +1273,10 @@
   "score": 45.4,
   "rs": 82,
   "status": "open",
-  "last": 110.46,
-  "ret_pct": 5.29,
+  "last": 110.79,
+  "ret_pct": 5.6,
   "max_pct": 10.41,
-  "days": 38,
+  "days": 39,
   "exit_date": null
  },
  {
@@ -1293,10 +1293,10 @@
   "score": 39.0,
   "rs": 76,
   "status": "open",
-  "last": 23.47,
-  "ret_pct": 9.72,
+  "last": 23.03,
+  "ret_pct": 7.67,
   "max_pct": 25.99,
-  "days": 38,
+  "days": 39,
   "exit_date": null
  },
  {
@@ -1373,10 +1373,10 @@
   "score": 37.0,
   "rs": 82,
   "status": "open",
-  "last": 343.37,
-  "ret_pct": 9.96,
-  "max_pct": 10.12,
-  "days": 37,
+  "last": 349.15,
+  "ret_pct": 11.81,
+  "max_pct": 11.97,
+  "days": 38,
   "exit_date": null
  },
  {
@@ -1493,10 +1493,10 @@
   "score": 60.6,
   "rs": 72,
   "status": "open",
-  "last": 58.88,
-  "ret_pct": 7.37,
+  "last": 58.59,
+  "ret_pct": 6.84,
   "max_pct": 10.94,
-  "days": 36,
+  "days": 37,
   "exit_date": null
  },
  {
@@ -1533,10 +1533,10 @@
   "score": 56.6,
   "rs": 88,
   "status": "open",
-  "last": 1098.5,
-  "ret_pct": 6.52,
+  "last": 1106.82,
+  "ret_pct": 7.32,
   "max_pct": 8.65,
-  "days": 36,
+  "days": 37,
   "exit_date": null
  },
  {
@@ -1613,10 +1613,10 @@
   "score": 50.4,
   "rs": 82,
   "status": "open",
-  "last": 265.3,
-  "ret_pct": 9.42,
+  "last": 263.08,
+  "ret_pct": 8.5,
   "max_pct": 10.4,
-  "days": 36,
+  "days": 37,
   "exit_date": null
  },
  {
@@ -1633,10 +1633,10 @@
   "score": 49.7,
   "rs": 62,
   "status": "open",
-  "last": 53.17,
-  "ret_pct": 7.46,
+  "last": 53.09,
+  "ret_pct": 7.3,
   "max_pct": 8.81,
-  "days": 36,
+  "days": 37,
   "exit_date": null
  },
  {
@@ -1673,10 +1673,10 @@
   "score": 48.7,
   "rs": 84,
   "status": "open",
-  "last": 305.68,
-  "ret_pct": 0.78,
+  "last": 306.09,
+  "ret_pct": 0.91,
   "max_pct": 8.47,
-  "days": 36,
+  "days": 37,
   "exit_date": null
  },
  {
@@ -1773,10 +1773,10 @@
   "score": 33.6,
   "rs": 79,
   "status": "open",
-  "last": 105.39,
-  "ret_pct": 9.55,
+  "last": 105.3,
+  "ret_pct": 9.46,
   "max_pct": 13.24,
-  "days": 36,
+  "days": 37,
   "exit_date": null
  },
  {
@@ -1793,10 +1793,10 @@
   "score": 32.4,
   "rs": 85,
   "status": "open",
-  "last": 26.3,
-  "ret_pct": 0.54,
+  "last": 25.89,
+  "ret_pct": -1.03,
   "max_pct": 5.43,
-  "days": 36,
+  "days": 37,
   "exit_date": null
  },
  {
@@ -1833,10 +1833,10 @@
   "score": 58.3,
   "rs": 81,
   "status": "open",
-  "last": 94.03,
-  "ret_pct": -2.23,
+  "last": 92.87,
+  "ret_pct": -3.43,
   "max_pct": 4.92,
-  "days": 36,
+  "days": 37,
   "exit_date": null
  },
  {
@@ -1973,10 +1973,10 @@
   "score": 66.4,
   "rs": 83,
   "status": "open",
-  "last": 16.15,
-  "ret_pct": 4.94,
+  "last": 16.11,
+  "ret_pct": 4.68,
   "max_pct": 9.94,
-  "days": 35,
+  "days": 36,
   "exit_date": null
  },
  {
@@ -2013,10 +2013,10 @@
   "score": 41.3,
   "rs": 83,
   "status": "open",
-  "last": 16.15,
-  "ret_pct": 4.8,
+  "last": 16.11,
+  "ret_pct": 4.54,
   "max_pct": 9.8,
-  "days": 35,
+  "days": 36,
   "exit_date": null
  },
  {
@@ -2073,10 +2073,10 @@
   "score": 59.8,
   "rs": 91,
   "status": "open",
-  "last": 24.25,
-  "ret_pct": 2.58,
+  "last": 24.3,
+  "ret_pct": 2.79,
   "max_pct": 8.38,
-  "days": 34,
+  "days": 35,
   "exit_date": null
  },
  {
@@ -2093,10 +2093,10 @@
   "score": 53.7,
   "rs": 80,
   "status": "open",
-  "last": 65.73,
-  "ret_pct": 14.81,
+  "last": 65.61,
+  "ret_pct": 14.6,
   "max_pct": 16.58,
-  "days": 34,
+  "days": 35,
   "exit_date": null
  },
  {
@@ -2113,10 +2113,10 @@
   "score": 39.6,
   "rs": 93,
   "status": "open",
-  "last": 43.85,
-  "ret_pct": 13.69,
+  "last": 42.67,
+  "ret_pct": 10.63,
   "max_pct": 23.52,
-  "days": 34,
+  "days": 35,
   "exit_date": null
  },
  {
@@ -2133,10 +2133,10 @@
   "score": 31.5,
   "rs": 80,
   "status": "open",
-  "last": 65.73,
-  "ret_pct": 13.92,
+  "last": 65.61,
+  "ret_pct": 13.71,
   "max_pct": 15.67,
-  "days": 34,
+  "days": 35,
   "exit_date": null
  },
  {
@@ -2233,10 +2233,10 @@
   "score": 51.9,
   "rs": 64,
   "status": "open",
-  "last": 37.69,
-  "ret_pct": 1.4,
+  "last": 37.43,
+  "ret_pct": 0.7,
   "max_pct": 14.26,
-  "days": 31,
+  "days": 32,
   "exit_date": null
  },
  {
@@ -2313,10 +2313,10 @@
   "score": 57.1,
   "rs": 73,
   "status": "open",
-  "last": 64.08,
-  "ret_pct": 2.5,
+  "last": 64.55,
+  "ret_pct": 3.25,
   "max_pct": 4.3,
-  "days": 28,
+  "days": 29,
   "exit_date": null
  },
  {
@@ -2333,10 +2333,10 @@
   "score": 46.5,
   "rs": 90,
   "status": "open",
-  "last": 234.91,
-  "ret_pct": 8.96,
+  "last": 234.22,
+  "ret_pct": 8.64,
   "max_pct": 11.91,
-  "days": 26,
+  "days": 27,
   "exit_date": null
  },
  {
@@ -2393,10 +2393,10 @@
   "score": 72.2,
   "rs": 92,
   "status": "open",
-  "last": 66.84,
-  "ret_pct": 38.21,
+  "last": 66.76,
+  "ret_pct": 38.05,
   "max_pct": 44.62,
-  "days": 22,
+  "days": 23,
   "exit_date": null
  },
  {
@@ -2413,10 +2413,10 @@
   "score": 73.5,
   "rs": 76,
   "status": "open",
-  "last": 37.73,
-  "ret_pct": 5.92,
+  "last": 37.86,
+  "ret_pct": 6.29,
   "max_pct": 10.95,
-  "days": 21,
+  "days": 22,
   "exit_date": null
  },
  {
@@ -2433,10 +2433,10 @@
   "score": 70.5,
   "rs": 89,
   "status": "open",
-  "last": 156.98,
-  "ret_pct": 0.97,
+  "last": 156.26,
+  "ret_pct": 0.51,
   "max_pct": 9.31,
-  "days": 21,
+  "days": 22,
   "exit_date": null
  },
  {
@@ -2453,10 +2453,10 @@
   "score": 66.1,
   "rs": 97,
   "status": "open",
-  "last": 29.8,
-  "ret_pct": 2.05,
+  "last": 29.71,
+  "ret_pct": 1.75,
   "max_pct": 2.74,
-  "days": 21,
+  "days": 22,
   "exit_date": null
  },
  {
@@ -2493,10 +2493,10 @@
   "score": 49.5,
   "rs": 90,
   "status": "open",
-  "last": 26.3,
-  "ret_pct": -3.06,
+  "last": 25.89,
+  "ret_pct": -4.57,
   "max_pct": 1.66,
-  "days": 21,
+  "days": 22,
   "exit_date": null
  },
  {
@@ -2533,10 +2533,10 @@
   "score": 50.1,
   "rs": 90,
   "status": "open",
-  "last": 33.6,
-  "ret_pct": 15.46,
-  "max_pct": 16.22,
-  "days": 19,
+  "last": 33.87,
+  "ret_pct": 16.39,
+  "max_pct": 16.77,
+  "days": 20,
   "exit_date": null
  },
  {
@@ -2553,10 +2553,10 @@
   "score": 82.0,
   "rs": 86,
   "status": "open",
-  "last": 17.98,
-  "ret_pct": 9.57,
+  "last": 18.31,
+  "ret_pct": 11.58,
   "max_pct": 13.71,
-  "days": 18,
+  "days": 19,
   "exit_date": null
  },
  {
@@ -2593,10 +2593,10 @@
   "score": 30.1,
   "rs": 96,
   "status": "open",
-  "last": 16.63,
-  "ret_pct": 7.57,
+  "last": 16.75,
+  "ret_pct": 8.34,
   "max_pct": 12.28,
-  "days": 18,
+  "days": 19,
   "exit_date": null
  },
  {
@@ -2613,10 +2613,10 @@
   "score": 55.7,
   "rs": 71,
   "status": "open",
-  "last": 41.99,
-  "ret_pct": 12.45,
+  "last": 42.23,
+  "ret_pct": 13.1,
   "max_pct": 13.98,
-  "days": 15,
+  "days": 16,
   "exit_date": null
  },
  {
@@ -2633,10 +2633,10 @@
   "score": 52.5,
   "rs": 85,
   "status": "open",
-  "last": 24.12,
-  "ret_pct": -1.67,
+  "last": 23.67,
+  "ret_pct": -3.51,
   "max_pct": 4.97,
-  "days": 14,
+  "days": 15,
   "exit_date": null
  },
  {
@@ -2653,10 +2653,10 @@
   "score": 53.6,
   "rs": 75,
   "status": "open",
-  "last": 27.53,
-  "ret_pct": 2.08,
+  "last": 27.51,
+  "ret_pct": 2.0,
   "max_pct": 2.67,
-  "days": 13,
+  "days": 14,
   "exit_date": null
  },
  {
@@ -2673,10 +2673,10 @@
   "score": 56.5,
   "rs": 90,
   "status": "open",
-  "last": 9.95,
-  "ret_pct": 2.26,
+  "last": 10.02,
+  "ret_pct": 2.98,
   "max_pct": 5.65,
-  "days": 12,
+  "days": 13,
   "exit_date": null
  },
  {
@@ -2693,10 +2693,10 @@
   "score": 78.2,
   "rs": 91,
   "status": "open",
-  "last": 159.16,
-  "ret_pct": 3.7,
+  "last": 158.79,
+  "ret_pct": 3.46,
   "max_pct": 5.52,
-  "days": 10,
+  "days": 11,
   "exit_date": null
  },
  {
@@ -2713,10 +2713,10 @@
   "score": 65.4,
   "rs": 91,
   "status": "open",
-  "last": 159.16,
-  "ret_pct": 3.94,
+  "last": 158.79,
+  "ret_pct": 3.7,
   "max_pct": 5.76,
-  "days": 10,
+  "days": 11,
   "exit_date": null
  },
  {
@@ -2793,10 +2793,10 @@
   "score": 36.2,
   "rs": 86,
   "status": "open",
-  "last": 123.46,
-  "ret_pct": -4.28,
+  "last": 122.48,
+  "ret_pct": -5.04,
   "max_pct": 2.31,
-  "days": 10,
+  "days": 11,
   "exit_date": null
  },
  {
@@ -2813,10 +2813,10 @@
   "score": 25.3,
   "rs": 82,
   "status": "open",
-  "last": 197.42,
-  "ret_pct": 0.36,
+  "last": 198.06,
+  "ret_pct": 0.69,
   "max_pct": 1.62,
-  "days": 10,
+  "days": 11,
   "exit_date": null
  },
  {
@@ -2833,10 +2833,10 @@
   "score": 68.1,
   "rs": 97,
   "status": "open",
-  "last": 25.21,
-  "ret_pct": 10.52,
+  "last": 25.25,
+  "ret_pct": 10.7,
   "max_pct": 15.08,
-  "days": 8,
+  "days": 9,
   "exit_date": null
  },
  {
@@ -2853,10 +2853,10 @@
   "score": 64.8,
   "rs": 84,
   "status": "open",
-  "last": 410.87,
-  "ret_pct": 2.91,
+  "last": 408.98,
+  "ret_pct": 2.43,
   "max_pct": 3.66,
-  "days": 6,
+  "days": 7,
   "exit_date": null
  },
  {
@@ -2873,10 +2873,10 @@
   "score": 56.8,
   "rs": 95,
   "status": "open",
-  "last": 33.26,
-  "ret_pct": 6.33,
-  "max_pct": 9.62,
-  "days": 6,
+  "last": 34.62,
+  "ret_pct": 10.68,
+  "max_pct": 11.06,
+  "days": 7,
   "exit_date": null
  },
  {
@@ -2893,10 +2893,10 @@
   "score": 75.2,
   "rs": 97,
   "status": "open",
-  "last": 27.53,
-  "ret_pct": 1.55,
+  "last": 27.69,
+  "ret_pct": 2.14,
   "max_pct": 2.91,
-  "days": 5,
+  "days": 6,
   "exit_date": null
  },
  {
@@ -2913,10 +2913,10 @@
   "score": 54.2,
   "rs": 84,
   "status": "open",
-  "last": 33.6,
-  "ret_pct": 6.06,
+  "last": 33.9,
+  "ret_pct": 7.01,
   "max_pct": 8.02,
-  "days": 5,
+  "days": 6,
   "exit_date": null
  },
  {
@@ -2933,10 +2933,10 @@
   "score": 54.0,
   "rs": 87,
   "status": "open",
-  "last": 444.7,
-  "ret_pct": 10.86,
-  "max_pct": 10.93,
-  "days": 5,
+  "last": 445.02,
+  "ret_pct": 10.94,
+  "max_pct": 12.11,
+  "days": 6,
   "exit_date": null
  },
  {
@@ -2953,10 +2953,10 @@
   "score": 29.0,
   "rs": 94,
   "status": "open",
-  "last": 26.32,
-  "ret_pct": -1.05,
+  "last": 26.55,
+  "ret_pct": -0.19,
   "max_pct": 2.03,
-  "days": 5,
+  "days": 6,
   "exit_date": null
  },
  {
@@ -2973,10 +2973,10 @@
   "score": 46.5,
   "rs": 89,
   "status": "open",
-  "last": 206.82,
-  "ret_pct": 1.25,
+  "last": 208.53,
+  "ret_pct": 2.09,
   "max_pct": 3.29,
-  "days": 5,
+  "days": 6,
   "exit_date": null
  },
  {
@@ -2993,10 +2993,10 @@
   "score": 41.2,
   "rs": 90,
   "status": "open",
-  "last": 85.11,
-  "ret_pct": 0.4,
+  "last": 84.79,
+  "ret_pct": 0.02,
   "max_pct": 3.59,
-  "days": 4,
+  "days": 5,
   "exit_date": null
  },
  {
@@ -3013,10 +3013,10 @@
   "score": 32.2,
   "rs": 80,
   "status": "open",
-  "last": 90.83,
-  "ret_pct": 0.91,
+  "last": 90.62,
+  "ret_pct": 0.68,
   "max_pct": 2.6,
-  "days": 4,
+  "days": 5,
   "exit_date": null
  }
 ]
